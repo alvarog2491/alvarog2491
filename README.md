@@ -23,25 +23,24 @@ Owning the full pipeline, from data ingestion to deployed API.
 **Security**
 Designing against prompt injection, over-permissioned tools, and context leakage from day one.
 
+**RAG**
+Building and optimizing retrieval pipelines that go beyond basic semantic search.
+
+**Tooling**
+Connecting agents to external tools and services via MCP servers.
+
 **Cost**
 Optimizing token usage, model selection, and inference patterns to keep systems efficient at scale.
 
 ---
 
-## 💡 What I'm thinking about
-
-- Agentic patterns that actually hold up in production
-- RAG optimization beyond the basics
-- The hard problem of making LLMs reliable enough to trust with real tasks
-- Evaluation strategies for non-deterministic systems
-
----
-
 ## 🔗 Let's connect
 
-I'm always happy to talk about agentic design patterns, RAG pipelines, or the messy reality of putting LLMs into production.
+I'm always happy to talk about agentic design patterns, RAG pipelines, or the real challenges of putting LLMs into production.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alvarog2491)
+<p align="center">
+  <a href="https://linkedin.com/in/alvarog2491"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
 ---
 
