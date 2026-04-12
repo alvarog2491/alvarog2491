@@ -1,6 +1,6 @@
 # Hey there, I'm Álvaro 👋
 
-I'm a software engineer currently deep in the **Python** and **AWS ecosystems**, where I focus on building and scaling AI-driven systems.
+I'm a Software and Machine learning Engineer currently deep in the **Python** and **AWS ecosystems**, where I focus on building and scaling AI-driven systems.
 
 My foundation was built in the world of **Java and enterprise backend architecture**, but I've made the leap toward **Data Science, AI, and Machine Learning**. These days, I'm less interested in prototypes and more focused on what it actually takes to ship **production-ready Agents**.
 
@@ -21,7 +21,7 @@ Designing eval frameworks and trace monitoring to understand what agents are act
 Owning the full pipeline, from data ingestion to deployed API.
 
 **Security**
-Designing against prompt injection, over-permissioned tools, and context leakage from day one.
+Designing against prompt injection, over-permissioned tools, and context leakage.
 
 **RAG**
 Building and optimizing retrieval pipelines that go beyond basic semantic search.
