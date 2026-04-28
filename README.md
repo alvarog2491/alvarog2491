@@ -2,7 +2,7 @@
 
 I'm a Software and Machine learning Engineer currently deep in the **Python** and **AWS ecosystems**, where I focus on building and scaling AI-driven systems.
 
-My foundation was built in the world of **Java and enterprise backend architecture**, but I've made the leap toward **Data Science, AI, and Machine Learning**. These days, I'm less interested in prototypes and more focused on what it actually takes to ship **production-ready Agents**.
+My foundation was built in the world of **Java and enterprise backend architecture**, but I've made the leap toward **Data Science, AI, and Machine Learning**. My focus now is on shipping **production-ready AI systems** connected to AI Agents.
 
 ---
 
@@ -42,8 +42,3 @@ I'm always happy to talk about agentic design patterns, RAG pipelines, or the re
   <a href="https://linkedin.com/in/alvarog2491"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6A9FB5&center=true&vCenter=true&width=435&lines=Building+agents+that+actually+work.;Python+%7C+AI+%7C+AWS;From+prototype+to+production." alt="Typing SVG" />
-</p>
