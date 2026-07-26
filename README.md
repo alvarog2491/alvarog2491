@@ -4,6 +4,8 @@ I'm a Software and Machine learning Engineer currently deep in the **Python** an
 
 My foundation was built in the world of **Java and enterprise backend architecture**, but I've made the leap toward **Data Science, AI, and Machine Learning**. My focus now is on shipping **production-ready AI systems** connected to AI Agents.
 
+I'm also the creator of **[Agentyme](https://www.agentyme.com/)** feel free to visit and take a look. 🚀
+
 ---
 
 ## 🛠 What I'm up to
@@ -40,5 +42,6 @@ I'm always happy to talk about agentic design patterns, RAG pipelines, or the re
 
 <p align="center">
   <a href="https://linkedin.com/in/alvarog2491"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.agentyme.com/"><img src="https://img.shields.io/badge/Agentyme-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 </p>
 
