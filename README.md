@@ -36,6 +36,50 @@ Optimizing token usage, model selection, and inference patterns to keep systems 
 
 ---
 
+## 🏅 Certifications
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://www.credly.com/badges/66243a69-e1ee-41cb-ae29-5c2b19f5715f/" target="_blank">
+        <img src="https://images.credly.com/size/340x340/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="120" alt="AWS Certified Generative AI Developer – Professional" />
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.credly.com/badges/248f8c0f-5f81-4977-bf3a-9092603e6dfc/" target="_blank">
+        <img src="https://images.credly.com/size/340x340/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" width="120" alt="AWS Certified Machine Learning Engineer – Associate" />
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.credly.com/badges/a5e4ee86-ecaf-4da9-ad50-ae9be96ae4d0/" target="_blank">
+        <img src="https://images.credly.com/size/340x340/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="120" alt="CKAD: Certified Kubernetes Application Developer" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <table>
+        <tr>
+          <td align="center" width="160">
+            <a href="https://www.datacamp.com/certificate/AEDS0019736180781" target="_blank">
+              <img src="https://media.datacamp.com/cms/certification-ai-engineer-for-data-scientist-associate-badge.png" width="120" alt="AI Engineer for Data Scientists Associate" />
+            </a>
+          </td>
+          <td align="center" width="160">
+            <a href="https://www.datacamp.com/certificate/DSA0010329062277" target="_blank">
+              <img src="https://media.datacamp.com/legacy/Certification/Badges%202024/outline/DS_Associate_-_badge_with_outline.png" width="120" alt="Data Scientist Associate" />
+            </a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
 ## 🔗 Let's connect
 
 I'm always happy to talk about agentic design patterns, RAG pipelines, or the real challenges of putting LLMs into production.
@@ -44,4 +88,3 @@ I'm always happy to talk about agentic design patterns, RAG pipelines, or the re
   <a href="https://linkedin.com/in/alvarog2491"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.agentyme.com/"><img src="https://img.shields.io/badge/Agentyme-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 </p>
-
