@@ -14,7 +14,7 @@ I'm also the creator of **[Agentyme](https://www.agentyme.com/)** feel free to v
 Building agents that plan, use tools, manage memory, and recover from failures.
 
 **Production AI**
-Deploying agent architectures, currently focused on **AWS Bedrock AgentCore**.
+Deploying agent architectures.
 
 **Evaluation & Observability**
 Designing eval frameworks and trace monitoring to understand what agents are actually doing in production.
