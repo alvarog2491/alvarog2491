@@ -42,6 +42,11 @@ Optimizing token usage, model selection, and inference patterns to keep systems 
 <table>
   <tr>
     <td align="center" width="160">
+      <a href="https://www.credly.com/badges/06fc3f39-8e5f-4aaf-b7a1-66e8e31fccf0/public_url" target="_blank">
+        <img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120" alt="AWS Certified Solutions Architect – Professional" />
+      </a>
+    </td>
+    <td align="center" width="160">
       <a href="https://www.credly.com/badges/66243a69-e1ee-41cb-ae29-5c2b19f5715f/" target="_blank">
         <img src="https://images.credly.com/size/340x340/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="120" alt="AWS Certified Generative AI Developer – Professional" />
       </a>
@@ -51,10 +56,18 @@ Optimizing token usage, model selection, and inference patterns to keep systems 
         <img src="https://images.credly.com/size/340x340/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" width="120" alt="AWS Certified Machine Learning Engineer – Associate" />
       </a>
     </td>
-    <td align="center" width="160">
-      <a href="https://www.credly.com/badges/a5e4ee86-ecaf-4da9-ad50-ae9be96ae4d0/" target="_blank">
-        <img src="https://images.credly.com/size/340x340/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="120" alt="CKAD: Certified Kubernetes Application Developer" />
-      </a>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <table>
+        <tr>
+          <td align="center" width="160">
+            <a href="https://www.credly.com/badges/a5e4ee86-ecaf-4da9-ad50-ae9be96ae4d0/" target="_blank">
+              <img src="https://images.credly.com/size/340x340/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="120" alt="CKAD: Certified Kubernetes Application Developer" />
+            </a>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
