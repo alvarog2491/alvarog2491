@@ -52,13 +52,21 @@ Optimizing token usage, model selection, and inference patterns to keep systems 
       </a>
     </td>
     <td align="center" width="160">
+      <a href="https://www.credly.com/badges/033c2e55-de51-49d6-ace6-4861345f10e3/public_url" target="_blank">
+        <img src="https://images.credly.com/size/340x340/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" width="120" alt="AWS Certified DevOps Engineer – Professional" />
+      </a>
+    </td>
+    <td align="center" width="160">
       <a href="https://www.credly.com/badges/248f8c0f-5f81-4977-bf3a-9092603e6dfc/" target="_blank">
         <img src="https://images.credly.com/size/340x340/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" width="120" alt="AWS Certified Machine Learning Engineer – Associate" />
       </a>
     </td>
   </tr>
   <tr>
-    <td colspan="3" align="center">
+    <td colspan="4"><hr style="border: none; border-top: 1px solid #444; margin: 4px 0;" /></td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">
       <table>
         <tr>
           <td align="center" width="160">
@@ -71,7 +79,10 @@ Optimizing token usage, model selection, and inference patterns to keep systems 
     </td>
   </tr>
   <tr>
-    <td colspan="3" align="center">
+    <td colspan="4"><hr style="border: none; border-top: 1px solid #444; margin: 4px 0;" /></td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">
       <table>
         <tr>
           <td align="center" width="160">
